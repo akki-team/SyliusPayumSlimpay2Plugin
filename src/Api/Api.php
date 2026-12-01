@@ -72,7 +72,7 @@ class Api
      * @return Resource
      * @throws Exception
      */
-    public function signMandate($subscriberReference, $paymentSchema, array $mandateFields, string $returnUrl, string $cancelUrl = '', string $mandateReference)
+    public function signMandate($subscriberReference, $paymentSchema, array $mandateFields, string $returnUrl, string $cancelUrl, string $mandateReference)
     {
         $fields = [
             'started' => true,
